@@ -17,7 +17,7 @@
 
 - 💬 Ask me about: **Python, Java, C++, Full Stack Web Development**
 
-- 📄 Know more about my experiences: [Resume Link]([https://drive.google.com/drive/folders/1-c4OyIxvGOp_uPWg_xlx4Xh7j1Z5ReWN](https://drive.google.com/drive/folders/1_NSZb5Phy1-rr4sNDvtQUCpljIMBhqVY?usp=drive_link))
+- 📄 Know more about my experiences: [Resume Link](https://drive.google.com/drive/folders/1-c4OyIxvGOp_uPWg_xlx4Xh7j1Z5ReWN](https://drive.google.com/drive/folders/1_NSZb5Phy1-rr4sNDvtQUCpljIMBhqVY?usp=drive_link)
 
 - ⚡ Fun fact: **I love Cricket, Kabaddi, Esports (BGMI) and Cubing!**
 
