@@ -1,76 +1,94 @@
-<h1 align="center">Hi 👋, I'm Ojaswee Upadhyay</h1>
-<h3 align="center">A passionate Full Stack Developer and Programmer</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi!%20I'm%20Ojaswee%20Upadhyay&fontSize=70&fontAlignY=35&desc=Full%20Stack%20%7C%20Open%20Source%20%7C%20AI%2FML%20Enthusiast&descAlignY=55&descSize=25" />
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;Python%20%7C%20Java%20%7C%20C%2B%2B%20Programmer;Always%20learning%20new%20things...&center=true&width=500&height=50">
-</p>
+<h3 align="center">Building scalable systems, contributing to open-source, and pushing the boundaries of Web & AI 🚀</h3>
 
-- 🌱 I’m currently working on **Web Development, DSA and Competitive Programming**
+<div align="center">
+  <a href="https://linkedin.com/in/ojaswee-upadhyay-79a041320/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ojaswee2095@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://leetcode.com/u/coder209/"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://drive.google.com/drive/folders/1_NSZb5Phy1-rr4sNDvtQUCpljIMBhqVY?usp=drive_link"><img src="https://img.shields.io/badge/-Resume-4285F4?style=for-the-badge&logo=Google-Drive&logoColor=white" alt="Resume"/></a>
+</div>
 
-- 📫 How to reach me: **ojaswee2095@gmail.com**
+<br/>
 
-- 👨‍💻 Check out my profiles:
-  - [LinkedIn](https://www.linkedin.com/in/ojaswee-upadhyay-79a041320/)
-  - [GitHub](https://github.com/Ojas2095)
-  - [LeetCode](https://leetcode.com/u/coder209/)
-  - [HackerRank](https://www.hackerrank.com/profile/ojaswee2095)
-
-- 💬 Ask me about: **Python, Java, C++, Full Stack Web Development**
-
-- 📄 Know more about my experiences: [Resume Link](https://drive.google.com/drive/folders/1-c4OyIxvGOp_uPWg_xlx4Xh7j1Z5ReWN](https://drive.google.com/drive/folders/1_NSZb5Phy1-rr4sNDvtQUCpljIMBhqVY?usp=drive_link)
-
-- ⚡ Fun fact: **I love Cricket, Kabaddi, Esports (BGMI) and Cubing!**
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Engineer;Open+Source+Contributor+(ZIO,+Tari,+TypeORM);AI%2FML+Researcher;Always+learning+new+things...&center=true&width=500&height=50&font=Space+Grotesk&color=2563EB">
+</div>
 
 ---
 
-## 🛠️ Languages and Tools:
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-  <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white"/>
-</p>
+### 👨‍💻 About Me
+- 🎓 **B.Tech CSE** student at UPES (Expected 2028).
+- 🏆 **Hyperledger LFX Mentorship** Candidate for the Identus Identity Portal (SSI & Cardano integration).
+- 💸 **High-Impact Open Source Contributor**: Secured bounties in **ZIO ($4,000)**, **Tari Aiteen (60,000 XTM)**, and **TypeORM**.
+- 🧠 Built the **Federated Domain-Generalizable CNN (FDG-CNN)** achieving **94.42% accuracy** on unseen target domains.
+- 💻 Avid competitive programmer with **100+ LeetCode problems** solved.
+- ⚡ Fun fact: I average **17.62s** solving a Rubik's Cube!
 
 ---
 
-## 📈 GitHub Stats:
+### 🛠️ Tech Stack & Tools
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ojas2095&show_icons=true&theme=radical" width="45%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ojas2095&theme=radical" width="45%" />
-</p>
+<div align="center">
+  <h4>Languages</h4>
+  <p>
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+    <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
+    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  </p>
+  
+  <h4>Frontend</h4>
+  <p>
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+    <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  </p>
+
+  <h4>Backend & Databases</h4>
+  <p>
+    <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
+    <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
+    <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+    <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  </p>
+  
+  <h4>AI/ML & Tools</h4>
+  <p>
+    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+    <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
+  </p>
+</div>
 
 ---
 
-## 🏆 LeetCode Stats:
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/coder209?theme=dark&font=Baloo+Bhai&ext=contest" width="70%" />
-</p>
+### 📊 GitHub Stats & Streaks
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ojas2095&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ojas2095&theme=tokyonight&hide_border=true&background=0D1117" width="48%" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ojas2095&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="60%" />
+</div>
 
 ---
 
-<h3 align="center">Connect with me 🤝</h3>
-<p align="center">
-  <a href="https://linkedin.com/in/ojaswee-upadhyay-79a041320/" target="blank">
-    <img align="center" src="https://img.icons8.com/fluent/48/000000/linkedin.png" alt="linkedin" />
-  </a>
-  <a href="https://github.com/Ojas2095" target="blank">
-    <img align="center" src="https://img.icons8.com/fluent/48/000000/github.png" alt="github" />
-  </a>
-  <a href="https://leetcode.com/u/coder209/" target="blank">
-    <img align="center" src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/48/000000/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-shadow-tal-revivo.png" alt="leetcode" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/ojaswee2095" target="blank">
-    <img align="center" src="https://img.icons8.com/ios-filled/50/000000/hackerrank.png" alt="hackerrank" />
-  </a>
-</p>
+### 🏆 LeetCode Profile
 
----
+<div align="center">
+  <img src="https://leetcard.jacoblin.cool/coder209?theme=dark&font=Baloo+Bhai&ext=contest&bg=0D1117" width="70%" />
+</div>
 
-# 🚀 Let's make it awesome together!!
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+</div>
 
